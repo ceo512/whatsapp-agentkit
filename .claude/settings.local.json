@@ -18,7 +18,10 @@
       "Write",
       "Edit",
       "Glob",
-      "Grep"
+      "Grep",
+      "Bash(ngrok version *)",
+      "Bash(ngrok config *)",
+      "Bash(curl *)"
     ]
   }
 }
